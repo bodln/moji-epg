@@ -1,0 +1,1757 @@
+[
+{
+"name": "RS: RTS 1",
+"src": "RS1",
+"id": "RTS.1.rs"
+},
+{
+"name": "RS: RTS 2",
+"src": "RS1",
+"id": "RTS.2..rs"
+},
+{
+"name": "RS: RTS 3",
+"src": "RS1",
+"id": "RTS.3.rs"
+},
+{
+"name": "RS: RTS Zivot",
+"src": "RS1",
+"id": "RTS.Život.rs"
+},
+{
+"name": "RS: RTS Svet",
+"src": "HR1",
+"id": "RTS.Svet.hr"
+},
+{
+"name": "RS: RTS Trezor",
+"src": "RS1",
+"id": "RTS.Trezor.rs"
+},
+{
+"name": "RS: RTS Muzika",
+"src": "RS1",
+"id": "RTS.Muzika.rs"
+},
+{
+"name": "RS: RTS Drama",
+"src": "RS1",
+"id": "RTS.Drama.rs"
+},
+{
+"name": "RS: RTRS",
+"src": "RS1",
+"id": "RTRS.rs"
+},
+{
+"name": "RS: Nova HD",
+"src": "HR1",
+"id": "Nova.TV.HD.hr"
+},
+{
+"name": "RS: Nova S (B)",
+"src": "RS1",
+"id": "NOVA.S.HD.(RS).rs"
+},
+{
+"name": "RS: Nova Cinema FHD",
+"src": "HR1",
+"id": "Nova.Cinema.hr"
+},
+{
+"name": "RS: Nova Family FHD",
+"src": "HR1",
+"id": "Nova.Family.hr"
+},
+{
+"name": "RS: Nova Series",
+"src": "RS1",
+"id": "Nova.Series.rs"
+},
+{
+"name": "RS: Prva TV",
+"src": "RS1",
+"id": "Prva.rs"
+},
+{
+"name": "RS: Prva Plus",
+"src": "RS1",
+"id": "Prva.plus.(RS).rs"
+},
+{
+"name": "RS: Prva MAX",
+"src": "RS1",
+"id": "Prva.MAX.rs"
+},
+{
+"name": "RS: Prva World",
+"src": "RS1",
+"id": "Prva.World.rs"
+},
+{
+"name": "RS: B92",
+"src": "RS1",
+"id": "B92.rs"
+},
+{
+"name": "RS: N1",
+"src": "RS1",
+"id": "N1.HD.(RS).rs"
+},
+{
+"name": "RS: Zadruga Uživo 1",
+"src": "BA1",
+"id": "Zadruga.Live.1.(BIH).ba"
+},
+{
+"name": "RS: Zadruga Uživo 2",
+"src": "BA1",
+"id": "Zadruga.Live.2.(BIH).ba"
+},
+{
+"name": "RS: Zadruga Uživo 3",
+"src": "BA1",
+"id": "Zadruga.Live.3.(BIH).ba"
+},
+{
+"name": "RS: Zadruga Uživo 4",
+"src": "BA1",
+"id": "Zadruga.Live.4.(BIH).ba"
+},
+{
+"name": "RS: Pink",
+"src": "RS1",
+"id": "TV.Pink.rs"
+},
+{
+"name": "RS: Pink Zabava",
+"src": "RS1",
+"id": "Pink.Zabava.rs"
+},
+{
+"name": "RS: Pink World",
+"src": "RS1",
+"id": "Pink.World.rs"
+},
+{
+"name": "RS: Pink Soap",
+"src": "RS1",
+"id": "Pink.Soap.rs"
+},
+{
+"name": "RS: Pink Romance",
+"src": "RS1",
+"id": "Pink.Romance.rs"
+},
+{
+"name": "RS: Pink Reality",
+"src": "RS1",
+"id": "Pink.Reality.(RS).rs"
+},
+{
+"name": "RS: Pink Premium",
+"src": "RS1",
+"id": "Pink.Premium.rs"
+},
+{
+"name": "RS: Pink Serije",
+"src": "RS1",
+"id": "Pink.Serije.rs"
+},
+{
+"name": "RS: Pink Pedia",
+"src": "RS1",
+"id": "Pink.Pedia.rs"
+},
+{
+"name": "RS: Pink Horror",
+"src": "RS1",
+"id": "Pink.Horror.rs"
+},
+{
+"name": "RS: Pink Movies",
+"src": "RS1",
+"id": "Pink.Movies.rs"
+},
+{
+"name": "RS: Pink Film",
+"src": "RS1",
+"id": "Pink.Film.rs"
+},
+{
+"name": "RS: Pink Western",
+"src": "RS1",
+"id": "Pink.Western.rs"
+},
+{
+"name": "RS: Pink Thriller",
+"src": "RS1",
+"id": "Pink.Thriller.rs"
+},
+{
+"name": "RS: Pink Action",
+"src": "RS1",
+"id": "Pink.Action.rs"
+},
+{
+"name": "RS: Pink Comedy",
+"src": "RS1",
+"id": "Pink.Comedy.rs"
+},
+{
+"name": "RS: Pink Music",
+"src": "RS1",
+"id": "Pink.Music.rs"
+},
+{
+"name": "RS: Pink Music 2",
+"src": "RS1",
+"id": "Pink.Music.2.rs"
+},
+{
+"name": "RS: Pink Koncert",
+"src": "RS1",
+"id": "Pink.Koncert.rs"
+},
+{
+"name": "RS: Pink Hits 2",
+"src": "RS1",
+"id": "Pink.Hits.2.rs"
+},
+{
+"name": "RS: Pink Folk 2",
+"src": "RS1",
+"id": "Pink.Folk.2.rs"
+},
+{
+"name": "RS: Pink Plus",
+"src": "RS1",
+"id": "Pink.Plus.rs"
+},
+{
+"name": "RS: Pink Kids",
+"src": "RS1",
+"id": "Pink.Kids.rs"
+},
+{
+"name": "RS: Pink Kids",
+"src": "RS1",
+"id": "Pink.Kids.rs"
+},
+{
+"name": "RS: Pink World Cinema",
+"src": "RS1",
+"id": "Pink.World.Cinema.rs"
+},
+{
+"name": "RS: Pink Crime & Mystery",
+"src": "RS1",
+"id": "Pink.Crime.&.Mystery.rs"
+},
+{
+"name": "RS: Pink Sci-FI & Fantasy",
+"src": "RS1",
+"id": "Pink.Sci-Fi.&.Fantasy.rs"
+},
+{
+"name": "RS: Pink Show",
+"src": "RS1",
+"id": "Pink.Show.rs"
+},
+{
+"name": "RS: Pink Classic",
+"src": "RS1",
+"id": "Pink.Classic.rs"
+},
+{
+"name": "RS: Pink Family",
+"src": "RS1",
+"id": "Pink.Family.rs"
+},
+{
+"name": "RS: Pink Style",
+"src": "RS1",
+"id": "Pink.Style.rs"
+},
+{
+"name": "RS: Pink Extra",
+"src": "RS1",
+"id": "Pink.Extra.rs"
+},
+{
+"name": "RS: Pink Kuvar",
+"src": "RS1",
+"id": "Pink.Kuvar.rs"
+},
+{
+"name": "RS: Pink & Roll",
+"src": "RS1",
+"id": "Pink&Roll.rs"
+},
+{
+"name": "RS: Pink Hits",
+"src": "RS1",
+"id": "Pink.Hits.(RS).rs"
+},
+{
+"name": "RS: Pink Fashion",
+"src": "RS1",
+"id": "Pink.Fashion.rs"
+},
+{
+"name": "RS: Fight Network HD",
+"src": "RS1",
+"id": "Fight.Network.rs"
+},
+{
+"name": "RS: Crvena Zvezda TV FHD",
+"src": "RS1",
+"id": "Zvezda.TV.rs"
+},
+{
+"name": "RS: ARENA FIGHT HD",
+"src": "RS1",
+"id": "Arena.Fight.rs"
+},
+{
+"name": "RS: ARENA SPORT ADRENALIN FHD",
+"src": "RS1",
+"id": "Arena.Adrenalin.rs"
+},
+{
+"name": "RS: ARENA SPORT TENIS FHD",
+"src": "RS1",
+"id": "Arena.Tenis.rs"
+},
+{
+"name": "RS: ARENA SPORT PREMIUM 1",
+"src": "RS1",
+"id": "Arena.PREMIUM.1.rs"
+},
+{
+"name": "RS: ARENA SPORT PREMIUM 2",
+"src": "RS1",
+"id": "Arena.PREMIUM.2.rs"
+},
+{
+"name": "RS: ARENA SPORT PREMIUM 3",
+"src": "RS1",
+"id": "Arena.PREMIUM.3.rs"
+},
+{
+"name": "RS: ARENA SPORT PREMIUM 4 FHD",
+"src": "RS1",
+"id": "Arena.PREMIUM.4.rs"
+},
+{
+"name": "RS: ARENA SPORT PREMIUM 5 FHD",
+"src": "RS1",
+"id": "Arena.PREMIUM.5.rs"
+},
+{
+"name": "RS: ARENA SPORT 1x2 FHD",
+"src": "RS1",
+"id": "Arena.Sport.1x2..rs"
+},
+{
+"name": "RS: ARENA SPORT 1 HD",
+"src": "RS1",
+"id": "Arena.Sport.1.rs"
+},
+{
+"name": "RS: ARENA SPORT 2 HD",
+"src": "RS1",
+"id": "Arena.Sport.2.rs"
+},
+{
+"name": "RS: ARENA SPORT 3 HD",
+"src": "RS1",
+"id": "Arena.Sport.3.rs"
+},
+{
+"name": "RS: ARENA SPORT 4 HD",
+"src": "RS1",
+"id": "Arena.Sport.4.rs"
+},
+{
+"name": "RS: ARENA SPORT 5 HD",
+"src": "RS1",
+"id": "Arena.Sport.5.rs"
+},
+{
+"name": "RS: ARENA SPORT 6 FHD",
+"src": "RS1",
+"id": "Arena.Sport.6.rs"
+},
+{
+"name": "RS: ARENA SPORT 7 FHD",
+"src": "RS1",
+"id": "Arena.Sport.7.rs"
+},
+{
+"name": "RS: ARENA SPORT 8 FHD",
+"src": "RS1",
+"id": "Arena.Sport.8.rs"
+},
+{
+"name": "RS: ARENA SPORT 9 FHD",
+"src": "RS1",
+"id": "Arena.Sport.9.rs"
+},
+{
+"name": "RS: ARENA SPORT FHD 10",
+"src": "RS1",
+"id": "Arena.Sport.10.rs"
+},
+{
+"name": "RS: GP1 FHD",
+"src": "HR1",
+"id": "GP1.HD.hr"
+},
+{
+"name": "RS: 24 Kitchen",
+"src": "RS1",
+"id": "24Kitchen.rs"
+},
+{
+"name": "RS: A TV",
+"src": "RS1",
+"id": "ATV.rs"
+},
+{
+"name": "RS: AMC",
+"src": "RS1",
+"id": "AMC.rs"
+},
+{
+"name": "RS: Animal Planet",
+"src": "RS1",
+"id": "Animal.Planet.HD.(RS).rs"
+},
+{
+"name": "RS: AXN",
+"src": "RS1",
+"id": "AXN.rs"
+},
+{
+"name": "RS: AXN Spin",
+"src": "RS1",
+"id": "AXN.Spin.rs"
+},
+{
+"name": "RS: Baby TV",
+"src": "RS1",
+"id": "Baby.TV.rs"
+},
+{
+"name": "RS: Balkan Trip HD",
+"src": "RS1",
+"id": "Balkan.Trip.rs"
+},
+{
+"name": "RS: Balkanika",
+"src": "BA1",
+"id": "Balkanika.(BIH).ba"
+},
+{
+"name": "RS: BBC Earth",
+"src": "RS1",
+"id": "BBC.Earth.HD.(RS).rs"
+},
+{
+"name": "RS: Belle Amie",
+"src": "RS1",
+"id": "TV.Belle.Amie.rs"
+},
+{
+"name": "RS: Blic TV",
+"src": "RS1",
+"id": "Blic.TV.rs"
+},
+{
+"name": "RS: BN Music",
+"src": "RS1",
+"id": "BN.Music.rs"
+},
+{
+"name": "RS: Cinemania",
+"src": "RS1",
+"id": "Cinemania.HD.rs"
+},
+{
+"name": "RS: CINEMANIA",
+"src": "RS1",
+"id": "Cinemania.HD.rs"
+},
+{
+"name": "RS: Cinemax 1",
+"src": "RS1",
+"id": "Cinemax.rs"
+},
+{
+"name": "RS: Cinemax 2",
+"src": "RS1",
+"id": "Cinemax.2.rs"
+},
+{
+"name": "RS: CineStar Tv 2",
+"src": "RS1",
+"id": "CineStar.TV.2.HD.(RS).rs"
+},
+{
+"name": "RS: Cinestar Action",
+"src": "RS1",
+"id": "CineStar.TV.Action.HD.(RS).rs"
+},
+{
+"name": "RS: Cinestar Fantasy",
+"src": "RS1",
+"id": "CineStar.TV.Fantasy.HD.(RS).rs"
+},
+{
+"name": "RS: Cinestar Premiere 1",
+"src": "RS1",
+"id": "CineStar.TV.Premiere.1.HD.(RS).rs"
+},
+{
+"name": "RS: Cinestar Premiere 2",
+"src": "RS1",
+"id": "CineStar.TV.Premiere.2.HD.(RS).rs"
+},
+{
+"name": "RS: CityPlay",
+"src": "RS1",
+"id": "City.play.rs"
+},
+{
+"name": "RS: CRIME & INVESTIGATION",
+"src": "RS1",
+"id": "Crime.and.Investigation.rs"
+},
+{
+"name": "RS: Da Vinci Learning",
+"src": "RS1",
+"id": "Da.Vinci.Learning.rs"
+},
+{
+"name": "RS: Discovery Channel",
+"src": "RS1",
+"id": "Discovery.Channel.rs"
+},
+{
+"name": "RS: Diva",
+"src": "RS1",
+"id": "Diva.rs"
+},
+{
+"name": "RS: Dizi",
+"src": "RS1",
+"id": "Dizi.rs"
+},
+{
+"name": "RS: DM SAT",
+"src": "RS1",
+"id": "DM.SAT.rs"
+},
+{
+"name": "RS: DOX Tv",
+"src": "RS1",
+"id": "Dox.TV.rs"
+},
+{
+"name": "RS: Duga TV",
+"src": "RS1",
+"id": "TV.Duga.plus.rs"
+},
+{
+"name": "RS: E!",
+"src": "RS1",
+"id": "TV.e.(CG)/(RS).rs"
+},
+{
+"name": "RS: Epic Drama",
+"src": "RS1",
+"id": "Epic.Drama.HD.(RS).rs"
+},
+{
+"name": "RS: Euro Cinema 3",
+"src": "RS1",
+"id": "Euro.Cinema.3.rs"
+},
+{
+"name": "RS: Euronews Srbija",
+"src": "RS1",
+"id": "Euronews.Serbia.rs"
+},
+{
+"name": "RS: Eurosport 1",
+"src": "RS1",
+"id": "Eurosport.1.HD.rs"
+},
+{
+"name": "RS: Eurosport 2",
+"src": "RS1",
+"id": "Eurosport.2.HD.rs"
+},
+{
+"name": "RS: FashionTV (FTV) 4K UHD",
+"src": "RS1",
+"id": "Fashion.TV.4K.rs"
+},
+{
+"name": "RS: Filmbox Extra",
+"src": "RS1",
+"id": "FilmBox.Extra.HD.(RS).rs"
+},
+{
+"name": "RS: Filmbox Stars",
+"src": "HR1",
+"id": "Film.Box.Stars.hr"
+},
+{
+"name": "RS: Grand TV",
+"src": "RS1",
+"id": "Grand.(RS).rs"
+},
+{
+"name": "RS: Happy TV",
+"src": "RS1",
+"id": "Happy.(RS).rs"
+},
+{
+"name": "RS: HBO Adria",
+"src": "RS1",
+"id": "HBO.rs"
+},
+{
+"name": "RS: HBO 2",
+"src": "RS1",
+"id": "HBO.2.rs"
+},
+{
+"name": "RS: HBO 3",
+"src": "RS1",
+"id": "HBO.3.rs"
+},
+{
+"name": "RS: History Channel",
+"src": "RS1",
+"id": "History.HD.(RS).rs"
+},
+{
+"name": "RS: History 2",
+"src": "RS1",
+"id": "History.2.rs"
+},
+{
+"name": "RS: HGTV FHD",
+"src": "HR1",
+"id": "HGTV.hr"
+},
+{
+"name": "RS: Hype",
+"src": "RS1",
+"id": "Hype.rs"
+},
+{
+"name": "RS: IDJ TV",
+"src": "RS1",
+"id": "IDJTV.HD.rs"
+},
+{
+"name": "RS: Informer TV",
+"src": "RS1",
+"id": "Informer.TV.rs"
+},
+{
+"name": "RS: INSAJDER TV",
+"src": "RS1",
+"id": "Insajder.rs"
+},
+{
+"name": "RS: Izvorna TV",
+"src": "BA1",
+"id": "Izvorna.TV.ba"
+},
+{
+"name": "RS: Jefimija TV",
+"src": "RS1",
+"id": "TV.Jefimija.rs"
+},
+{
+"name": "RS: K1 HD",
+"src": "RS1",
+"id": "TV.K-1.rs"
+},
+{
+"name": "RS: Kanal 6 HD",
+"src": "BA1",
+"id": "Kanal.6.ba"
+},
+{
+"name": "RS: KCN 1",
+"src": "RS1",
+"id": "TV.K::CN.1.rs"
+},
+{
+"name": "RS: Lov and Ribolov",
+"src": "RS1",
+"id": "Lov.i.Ribolov.(RS).rs"
+},
+{
+"name": "RS: Mini TV",
+"src": "HR1",
+"id": "MiniTV.hr"
+},
+{
+"name": "RS: Muzzik TV",
+"src": "HR1",
+"id": "Muzzik.TV.hr"
+},
+{
+"name": "RS: Narodna TV",
+"src": "RS1",
+"id": "Narodna.TV.rs"
+},
+{
+"name": "RS: Nat Geo Wild HD",
+"src": "RS1",
+"id": "Nat.Geo.Wild.HD.(RS).rs"
+},
+{
+"name": "RS: NATIONAL GEOGRAPHIC",
+"src": "RS1",
+"id": "National.Geographic.HD.(RS).rs"
+},
+{
+"name": "RS: Nautical TV",
+"src": "HR1",
+"id": "Nautical.Channel.hr"
+},
+{
+"name": "RS: Nick Jr.",
+"src": "RS1",
+"id": "Nick.Jr..(RS).rs"
+},
+{
+"name": "RS: Nickelodeon",
+"src": "RS1",
+"id": "Nickelodeon.HD.rs"
+},
+{
+"name": "RS: Pickbox HD",
+"src": "RS1",
+"id": "Pickbox.HD.(RS).rs"
+},
+{
+"name": "RS: Pikaboo",
+"src": "RS1",
+"id": "Pikaboo.HD.(RS).rs"
+},
+{
+"name": "RS: Podrinje TV",
+"src": "RS1",
+"id": "TV.Podrinje.rs"
+},
+{
+"name": "RS: Euro Cinema 1 FHD",
+"src": "RS1",
+"id": "Euro..Cinema.1.rs"
+},
+{
+"name": "RS: Euro Cinema 2 FHD",
+"src": "RS1",
+"id": "Euro.Cinema.2.rs"
+},
+{
+"name": "RS: Euro Cinema 4 FHD",
+"src": "RS1",
+"id": "Euro.Cinema.4.rs"
+},
+{
+"name": "RS: PRVA KICK",
+"src": "RS1",
+"id": "Prva.Kick.rs"
+},
+{
+"name": "RS: Radio Lola TV",
+"src": "RS1",
+"id": "Radio.Lola.HD.(Radiovizijski)..rs"
+},
+{
+"name": "RS: RED TV",
+"src": "RS1",
+"id": "Red.TV.rs"
+},
+{
+"name": "RS: RTS Klasika",
+"src": "RS1",
+"id": "RTS.Klasika.rs"
+},
+{
+"name": "RS: RTS Kolo",
+"src": "RS1",
+"id": "RTS.Kolo.rs"
+},
+{
+"name": "RS: RTS Nauka",
+"src": "RS1",
+"id": "RTS.Nauka.rs"
+},
+{
+"name": "RS: RTS Poletarac",
+"src": "RS1",
+"id": "RTS.Poletarac.rs"
+},
+{
+"name": "RS: RTV Novi Pazar",
+"src": "RS1",
+"id": "RTV.Novi.Pazar.rs"
+},
+{
+"name": "RS: RTV Novi Pazar (B)",
+"src": "RS1",
+"id": "RTV.Novi.Pazar.rs"
+},
+{
+"name": "RS: SOS Kanal",
+"src": "RS1",
+"id": "SOS.Kanal.Plus.rs"
+},
+{
+"name": "RS: STAR Channel",
+"src": "HR1",
+"id": "STAR.Channel.hr"
+},
+{
+"name": "RS: STAR Crime",
+"src": "RS1",
+"id": "Star.Crime.rs"
+},
+{
+"name": "RS: STAR Life",
+"src": "RS1",
+"id": "Star.Life.rs"
+},
+{
+"name": "RS: STAR Movies",
+"src": "RS1",
+"id": "Star.Movies.rs"
+},
+{
+"name": "RS: STUDIO B",
+"src": "RS1",
+"id": "Studio.B.rs"
+},
+{
+"name": "RS: SuperStar HD",
+"src": "RS1",
+"id": "SUPERSTAR.rs"
+},
+{
+"name": "RS: SuperStar 2",
+"src": "RS1",
+"id": "SUPERSTAR.2.rs"
+},
+{
+"name": "RS: SuperStar 3",
+"src": "RS1",
+"id": "SUPERSTAR.3.rs"
+},
+{
+"name": "RS: Tanjug",
+"src": "RS1",
+"id": "Tanjug.TV.rs"
+},
+{
+"name": "RS: TDI Radio TV",
+"src": "RS1",
+"id": "TDI.Radio.rs"
+},
+{
+"name": "RS: TOP TV",
+"src": "RS1",
+"id": "TOP.TV.rs"
+},
+{
+"name": "RS: Travel Channel",
+"src": "RS1",
+"id": "Travel.Channel.HD.rs"
+},
+{
+"name": "RS: TV Doma",
+"src": "HR1",
+"id": "Doma.TV.HD.hr"
+},
+{
+"name": "RS: TV Hram",
+"src": "RS1",
+"id": "TV.Hram.rs"
+},
+{
+"name": "RS: TV Pirot",
+"src": "RS1",
+"id": "TV.Pirot.rs"
+},
+{
+"name": "RS: TV Sarajevo",
+"src": "BA1",
+"id": "TV.Sarajevo.HD.(BH).ba"
+},
+{
+"name": "RS: UNA TV",
+"src": "RS1",
+"id": "UNA.TV.rs"
+},
+{
+"name": "RS: Viasat History",
+"src": "RS1",
+"id": "Viasat.History..rs"
+},
+{
+"name": "RS: Viasat Nature",
+"src": "RS1",
+"id": "Viasat.Nature.HD.(RS).rs"
+},
+{
+"name": "RS: Zvezda",
+"src": "RS1",
+"id": "Zvezda.TV.rs"
+},
+{
+"name": "RS: Sci-Fi",
+"src": "RS1",
+"id": "Sci.Fi.rs"
+},
+{
+"name": "BH: BHT 1 HD",
+"src": "BA1",
+"id": "BHT.1.HD.ba"
+},
+{
+"name": "BH: BHT HD",
+"src": "BA1",
+"id": "BHT.1.HD.ba"
+},
+{
+"name": "BH: Hayat",
+"src": "RS1",
+"id": "Hayat.rs"
+},
+{
+"name": "BH: Nova HD",
+"src": "HR1",
+"id": "Nova.TV.HD.hr"
+},
+{
+"name": "BH: OBN",
+"src": "RS1",
+"id": "OBN.rs"
+},
+{
+"name": "BH: FTV",
+"src": "RS1",
+"id": "FTV.TV.HD.(RS).rs"
+},
+{
+"name": "BH: FACE HD",
+"src": "RS1",
+"id": "Face.TV.rs"
+},
+{
+"name": "BH: FACE TV",
+"src": "RS1",
+"id": "Face.TV.rs"
+},
+{
+"name": "BH: ARENA SPORT PREMIUM HD 1",
+"src": "RS1",
+"id": "Arena.PREMIUM.1.rs"
+},
+{
+"name": "BH: ARENA SPORT PREMIUM HD 2",
+"src": "RS1",
+"id": "Arena.PREMIUM.2.rs"
+},
+{
+"name": "BH: ARENA SPORT PREMIUM HD 3",
+"src": "RS1",
+"id": "Arena.PREMIUM.3.rs"
+},
+{
+"name": "BH: ARENA SPORT HD 1",
+"src": "RS1",
+"id": "Arena.Sport.1.rs"
+},
+{
+"name": "BH: ARENA SPORT HD 2",
+"src": "RS1",
+"id": "Arena.Sport.2.rs"
+},
+{
+"name": "BH: ARENA SPORT HD 3",
+"src": "RS1",
+"id": "Arena.Sport.3.rs"
+},
+{
+"name": "BH: ARENA SPORT HD 4",
+"src": "RS1",
+"id": "Arena.Sport.4.rs"
+},
+{
+"name": "BH: ARENA SPORT HD 5",
+"src": "RS1",
+"id": "Arena.Sport.5.rs"
+},
+{
+"name": "BH: ARENA SPORT HD 6",
+"src": "RS1",
+"id": "Arena.Sport.6.rs"
+},
+{
+"name": "BH: ARENA SPORT ESPORT HD",
+"src": "RS1",
+"id": "Arena.Esport.rs"
+},
+{
+"name": "BH: ARENA SPORT FIGHT HD",
+"src": "RS1",
+"id": "Arena.Fight.rs"
+},
+{
+"name": "BH: BN TV",
+"src": "RS1",
+"id": "BN.rs"
+},
+{
+"name": "BH: City TV",
+"src": "RS1",
+"id": "TV.City.rs"
+},
+{
+"name": "BH: Hayat Folk",
+"src": "RS1",
+"id": "Hayat.Folk.Box.rs"
+},
+{
+"name": "BH: HAYAT Music",
+"src": "RS1",
+"id": "Hayat.Music.Box.rs"
+},
+{
+"name": "BH: HAYAT Plus",
+"src": "RS1",
+"id": "Hayat.rs"
+},
+{
+"name": "BH: HAYATOVCI",
+"src": "RS1",
+"id": "Hayatovci.rs"
+},
+{
+"name": "BH: Hema TV",
+"src": "BA1",
+"id": "Televizija.Hema.ba"
+},
+{
+"name": "BH: K3",
+"src": "RS1",
+"id": "K3.rs"
+},
+{
+"name": "BH: MTV Igman",
+"src": "BA1",
+"id": "MTV.Igman.HD.ba"
+},
+{
+"name": "BH: N1",
+"src": "BA1",
+"id": "N1.HD.(BH)/(BIH).ba"
+},
+{
+"name": "BH: NTV IC Kakanj",
+"src": "BA1",
+"id": "NTV.IC.Kakanj.ba"
+},
+{
+"name": "BH: O Kanal HD",
+"src": "RS1",
+"id": "O.Kanal.(RS).rs"
+},
+{
+"name": "BH: O Kanal Music HD",
+"src": "BA1",
+"id": "O.Kanal.Music.HD.ba"
+},
+{
+"name": "BH: Posavina TV",
+"src": "BA1",
+"id": "Posavina.TV.ba"
+},
+{
+"name": "BH: RTV Sana",
+"src": "BA1",
+"id": "RTV.Sana.ba"
+},
+{
+"name": "BH: RTV Zenica",
+"src": "BA1",
+"id": "RTV.Zenica.HD.ba"
+},
+{
+"name": "BH: RTVHB",
+"src": "BA1",
+"id": "RTVHB.HD.ba"
+},
+{
+"name": "BH: Sevdah TV",
+"src": "BA1",
+"id": "Sevdah.TV.ba"
+},
+{
+"name": "BH: TV Sarajevo",
+"src": "BA1",
+"id": "TV.Sarajevo.HD.(BH).ba"
+},
+{
+"name": "RS: Pink BH",
+"src": "RS1",
+"id": "Pink.BH.rs"
+},
+{
+"name": "RS: RTRS Plus",
+"src": "BA1",
+"id": "RTRS.Plus.ba"
+},
+{
+"name": "RS: Kurir HD",
+"src": "RS1",
+"id": "Kurir.TV.rs"
+},
+{
+"name": "RS: RTV VISOKO",
+"src": "BA1",
+"id": "RTV.Visoko.ba"
+},
+{
+"name": "BH: RTV Sana",
+"src": "BA1",
+"id": "RTV.Sana.ba"
+},
+{
+"name": "CRO: ARENA SPORT 1 HD",
+"src": "RS1",
+"id": "Arena.Sport.1.rs"
+},
+{
+"name": "CRO: ARENA SPORT 2 HD",
+"src": "RS1",
+"id": "Arena.Sport.2.rs"
+},
+{
+"name": "CRO: ARENA SPORT 3 HD",
+"src": "RS1",
+"id": "Arena.Sport.3.rs"
+},
+{
+"name": "CRO: ARENA SPORT 4 HD",
+"src": "RS1",
+"id": "Arena.Sport.4.rs"
+},
+{
+"name": "CRO: ARENA SPORT 5 HD",
+"src": "RS1",
+"id": "Arena.Sport.5.rs"
+},
+{
+"name": "CRO: ARENA SPORT 6 HD",
+"src": "RS1",
+"id": "Arena.Sport.6.rs"
+},
+{
+"name": "CRO: ARENA SPORT 7 FHD",
+"src": "RS1",
+"id": "Arena.Sport.7.rs"
+},
+{
+"name": "CRO: ARENA SPORT 8 FHD",
+"src": "RS1",
+"id": "Arena.Sport.8.rs"
+},
+{
+"name": "CRO: ARENA SPORT 9 FHD",
+"src": "RS1",
+"id": "Arena.Sport.9.rs"
+},
+{
+"name": "CRO: ARENA SPORT 10 FHD",
+"src": "RS1",
+"id": "Arena.Sport.10.rs"
+},
+{
+"name": "CRO: ARENA eSPORT FHD",
+"src": "RS1",
+"id": "Arena.Esport.rs"
+},
+{
+"name": "CRO: Sportska TV",
+"src": "HR1",
+"id": "Sportska.TV.hr"
+},
+{
+"name": "CRO: HRT 1",
+"src": "HR1",
+"id": "HTV1.HD.hr"
+},
+{
+"name": "CRO: HRT 2",
+"src": "HR1",
+"id": "HTV2.HD.hr"
+},
+{
+"name": "CRO: HRT 3",
+"src": "HR1",
+"id": "HTV3.HD.hr"
+},
+{
+"name": "CRO: HRT 4",
+"src": "HR1",
+"id": "HTV4.HD.hr"
+},
+{
+"name": "CRO: RTL",
+"src": "RS1",
+"id": "RTL.rs"
+},
+{
+"name": "CRO: RTL Croatia World HD",
+"src": "RS1",
+"id": "RTL.Croatia.World.rs"
+},
+{
+"name": "CRO: RTL+ FHD",
+"src": "RS1",
+"id": "RTL.rs"
+},
+{
+"name": "CRO: RTL 2",
+"src": "RS1",
+"id": "RTL.2.rs"
+},
+{
+"name": "CRO: RTL ADRIA",
+"src": "HR1",
+"id": "RTL.Adria.hr"
+},
+{
+"name": "CRO: RTL LIVING",
+"src": "HR1",
+"id": "RTL.Living.hr"
+},
+{
+"name": "CRO: RTL CRIME",
+"src": "HR1",
+"id": "RTL.Crime.hr"
+},
+{
+"name": "CRO: RTL Kockica",
+"src": "RS1",
+"id": "RTL.KOCKICA.rs"
+},
+{
+"name": "CRO: PRVA TV",
+"src": "RS1",
+"id": "Prva.rs"
+},
+{
+"name": "CRO: PRVA PLUS",
+"src": "RS1",
+"id": "Prva.plus.(RS).rs"
+},
+{
+"name": "CRO: NOVA",
+"src": "HR1",
+"id": "Nova.TV.HD.hr"
+},
+{
+"name": "CRO: Nova Family HD",
+"src": "HR1",
+"id": "Nova.Family.hr"
+},
+{
+"name": "CRO: Nova Cinema HD",
+"src": "HR1",
+"id": "Nova.Cinema.hr"
+},
+{
+"name": "CRO: N1 Hrvatska",
+"src": "RS1",
+"id": "N1.HD.(HR)/(RS).rs"
+},
+{
+"name": "CRO: 24 Kitchen",
+"src": "RS1",
+"id": "24Kitchen.rs"
+},
+{
+"name": "CRO: AMC",
+"src": "RS1",
+"id": "AMC.rs"
+},
+{
+"name": "CRO: Animal Planet",
+"src": "RS1",
+"id": "Animal.Planet.HD.(RS).rs"
+},
+{
+"name": "CRO: AXN Spin",
+"src": "RS1",
+"id": "AXN.Spin.rs"
+},
+{
+"name": "CRO: Baby TV",
+"src": "RS1",
+"id": "Baby.TV.rs"
+},
+{
+"name": "CRO: CINEMAX",
+"src": "RS1",
+"id": "Cinemax.rs"
+},
+{
+"name": "CRO: CINEMAX 2",
+"src": "RS1",
+"id": "Cinemax.2.rs"
+},
+{
+"name": "CRO: CINESTAR TV 2",
+"src": "RS1",
+"id": "CineStar.TV.2.HD.(RS).rs"
+},
+{
+"name": "CRO: CINESTAR TV ACTION",
+"src": "RS1",
+"id": "CineStar.TV.Action.HD.(RS).rs"
+},
+{
+"name": "CRO: CINESTAR TV Fantasy HD",
+"src": "RS1",
+"id": "CineStar.TV.Fantasy.HD.(RS).rs"
+},
+{
+"name": "CRO: CINESTAR PREMIERE 1",
+"src": "RS1",
+"id": "CineStar.TV.Premiere.1.HD.(RS).rs"
+},
+{
+"name": "CRO: CINESTAR PREMIERE 2",
+"src": "RS1",
+"id": "CineStar.TV.Premiere.2.HD.(RS).rs"
+},
+{
+"name": "CRO: CMC",
+"src": "RS1",
+"id": "CMC.HD.(HR).rs"
+},
+{
+"name": "CRO: Crime & Investigation",
+"src": "RS1",
+"id": "Crime.and.Investigation.rs"
+},
+{
+"name": "CRO: Discovery Channel",
+"src": "RS1",
+"id": "Discovery.Channel.rs"
+},
+{
+"name": "CRO: Diva",
+"src": "RS1",
+"id": "Diva.rs"
+},
+{
+"name": "CRO: DMC",
+"src": "HR1",
+"id": "DMC.hr"
+},
+{
+"name": "CRO: DocuBox",
+"src": "HR1",
+"id": "DocuBox.hr"
+},
+{
+"name": "CRO: Doku TV",
+"src": "HR1",
+"id": "Doku.TV.HD.hr"
+},
+{
+"name": "CRO: Doma TV",
+"src": "HR1",
+"id": "Doma.TV.HD.hr"
+},
+{
+"name": "CRO: E!",
+"src": "RS1",
+"id": "TV.e.(CG)/(RS).rs"
+},
+{
+"name": "CRO: FILMBOX EXTRA",
+"src": "RS1",
+"id": "FilmBox.Extra.HD.(RS).rs"
+},
+{
+"name": "CRO: HBO ADRIA HD",
+"src": "RS1",
+"id": "HBO.rs"
+},
+{
+"name": "CRO: HBO 2 FHD",
+"src": "RS1",
+"id": "HBO.2.rs"
+},
+{
+"name": "CRO: HBO 3 FHD",
+"src": "RS1",
+"id": "HBO.3.rs"
+},
+{
+"name": "CRO: HGTV FHD",
+"src": "HR1",
+"id": "HGTV.hr"
+},
+{
+"name": "CRO: History Channel",
+"src": "RS1",
+"id": "History.HD.(RS).rs"
+},
+{
+"name": "CRO: History 2",
+"src": "RS1",
+"id": "History.2.rs"
+},
+{
+"name": "CRO: Jadran TV",
+"src": "HR1",
+"id": "TV.Jadran.hr"
+},
+{
+"name": "CRO: Jugoton TV",
+"src": "HR1",
+"id": "Jugoton.hr"
+},
+{
+"name": "CRO: Kanal Ri",
+"src": "HR1",
+"id": "KanalRi.hr"
+},
+{
+"name": "CRO: KINO HD",
+"src": "HR1",
+"id": "Kino.TV.HD.hr"
+},
+{
+"name": "CRO: Klape i Tambure TV",
+"src": "HR1",
+"id": "Klape.i.Tambure.hr"
+},
+{
+"name": "CRO: Klasik TV",
+"src": "RS1",
+"id": "Klasik.rs"
+},
+{
+"name": "CRO: Laudato TV",
+"src": "HR1",
+"id": "Laudato.TV.hr"
+},
+{
+"name": "CRO: Libertas TV",
+"src": "HR1",
+"id": "Libertas.TV.hr"
+},
+{
+"name": "CRO: Lov I Ribolov",
+"src": "RS1",
+"id": "Lov.i.Ribolov.(RS).rs"
+},
+{
+"name": "CRO: Mini TV",
+"src": "HR1",
+"id": "MiniTV.hr"
+},
+{
+"name": "CRO: Narodna TV",
+"src": "RS1",
+"id": "Narodna.TV.rs"
+},
+{
+"name": "CRO: Nat Geo Wild",
+"src": "RS1",
+"id": "Nat.Geo.Wild.HD.(RS).rs"
+},
+{
+"name": "CRO: National Geographic",
+"src": "RS1",
+"id": "National.Geographic.HD.(RS).rs"
+},
+{
+"name": "CRO: Nick Jr",
+"src": "RS1",
+"id": "Nick.Jr..(RS).rs"
+},
+{
+"name": "CRO: Nickelodeon",
+"src": "RS1",
+"id": "Nickelodeon.HD.rs"
+},
+{
+"name": "CRO: RTL PASSION",
+"src": "HR1",
+"id": "RTL.Passion.hr"
+},
+{
+"name": "CRO: SB TV",
+"src": "HR1",
+"id": "SBTV.hr"
+},
+{
+"name": "CRO: SciFi",
+"src": "RS1",
+"id": "Sci.Fi.rs"
+},
+{
+"name": "CRO: Slavonska TV",
+"src": "HR1",
+"id": "Slavonska.TV.hr"
+},
+{
+"name": "CRO: Star HD",
+"src": "RS1",
+"id": "Star.rs"
+},
+{
+"name": "CRO: Star Crime",
+"src": "RS1",
+"id": "Star.Crime.rs"
+},
+{
+"name": "CRO: Star Life",
+"src": "RS1",
+"id": "Star.Life.rs"
+},
+{
+"name": "CRO: Star Movies",
+"src": "RS1",
+"id": "Star.Movies.rs"
+},
+{
+"name": "CRO: TLC",
+"src": "RS1",
+"id": "TLC.rs"
+},
+{
+"name": "CRO: Travel Channel",
+"src": "RS1",
+"id": "Travel.Channel.HD.rs"
+},
+{
+"name": "CRO: TV 1000",
+"src": "HR1",
+"id": "TV1000.hr"
+},
+{
+"name": "CRO: TV Dalmacija",
+"src": "HR1",
+"id": "Televizija.Dalmacija.hr"
+},
+{
+"name": "CRO: Viasat History",
+"src": "RS1",
+"id": "Viasat.History..rs"
+},
+{
+"name": "CRO: Viasat Nature",
+"src": "RS1",
+"id": "Viasat.Nature.HD.(RS).rs"
+},
+{
+"name": "CRO: VTV Varazdin",
+"src": "HR1",
+"id": "VTV.Varazdin.hr"
+},
+{
+"name": "CRO: Z1 HD",
+"src": "HR1",
+"id": "Z1.hr"
+},
+{
+"name": "MNE: RTCG 1",
+"src": "HR1",
+"id": "RTCG.hr"
+},
+{
+"name": "MNE: RTCG Sat",
+"src": "RS1",
+"id": "TVMNE.(RTCG.Sat.(RS)).rs"
+},
+{
+"name": "MNE: Prva TV CG",
+"src": "RS1",
+"id": "Prva.CG.rs"
+},
+{
+"name": "MNE: Nova M HD",
+"src": "RS1",
+"id": "Nova.M.HD.(RS).rs"
+},
+{
+"name": "MNE: Pink M",
+"src": "RS1",
+"id": "Pink.M.rs"
+},
+{
+"name": "MNE: Jadran TV",
+"src": "HR1",
+"id": "TV.Jadran.hr"
+},
+{
+"name": "MNE: Adria TV",
+"src": "RS1",
+"id": "ADRIA.TV.rs"
+},
+{
+"name": "MNE: Srpska TV",
+"src": "RS1",
+"id": "Srpska.TV..rs"
+},
+{
+"name": "MNE: TV A+",
+"src": "RS1",
+"id": "ATV.rs"
+},
+{
+"name": "MNE: TV E",
+"src": "RS1",
+"id": "TV.e.(CG)/(RS).rs"
+},
+{
+"name": "MNE: TV Vijesti",
+"src": "RS1",
+"id": "TV.Vijesti.HD.(RS).rs"
+},
+{
+"name": "MNE: TVE",
+"src": "RS1",
+"id": "TVE.(RS).rs"
+},
+{
+"name": "MNE: ARENA SPORT ADRENALIN FHD",
+"src": "RS1",
+"id": "Arena.Adrenalin.rs"
+},
+{
+"name": "MNE: ARENA SPORT TENIS FHD",
+"src": "RS1",
+"id": "Arena.Tenis.rs"
+},
+{
+"name": "MNE: ARENA SPORT PREMIUM 1",
+"src": "RS1",
+"id": "Arena.PREMIUM.1.rs"
+},
+{
+"name": "MNE: ARENA SPORT PREMIUM 2",
+"src": "RS1",
+"id": "Arena.PREMIUM.2.rs"
+},
+{
+"name": "MNE: ARENA SPORT PREMIUM 3",
+"src": "RS1",
+"id": "Arena.PREMIUM.3.rs"
+},
+{
+"name": "MNE: ARENA SPORT PREMIUM 4",
+"src": "RS1",
+"id": "Arena.PREMIUM.4.rs"
+},
+{
+"name": "MNE: ARENA SPORT PREMIUM 5",
+"src": "RS1",
+"id": "Arena.PREMIUM.5.rs"
+},
+{
+"name": "MNE: ARENA SPORT 1",
+"src": "RS1",
+"id": "Arena.Sport.1.rs"
+},
+{
+"name": "MNE: ARENA SPORT 2",
+"src": "RS1",
+"id": "Arena.Sport.2.rs"
+},
+{
+"name": "MNE: ARENA SPORT 3",
+"src": "RS1",
+"id": "Arena.Sport.3.rs"
+},
+{
+"name": "MNE: ARENA SPORT 4",
+"src": "RS1",
+"id": "Arena.Sport.4.rs"
+},
+{
+"name": "MNE: ARENA SPORT 5",
+"src": "RS1",
+"id": "Arena.Sport.5.rs"
+},
+{
+"name": "MNE: ARENA SPORT 6",
+"src": "RS1",
+"id": "Arena.Sport.6.rs"
+},
+{
+"name": "MNE: ARENA SPORT 7",
+"src": "RS1",
+"id": "Arena.Sport.7.rs"
+},
+{
+"name": "MNE: ARENA SPORT 8",
+"src": "RS1",
+"id": "Arena.Sport.8.rs"
+},
+{
+"name": "MNE: ARENA SPORT 9",
+"src": "RS1",
+"id": "Arena.Sport.9.rs"
+},
+{
+"name": "MNE: ARENA SPORT 10",
+"src": "RS1",
+"id": "Arena.Sport.10.rs"
+},
+{
+"name": "MNE: ARENA SPORT 1x2",
+"src": "RS1",
+"id": "Arena.Sport.1x2..rs"
+},
+{
+"name": "MNE: Arena Esport",
+"src": "RS1",
+"id": "Arena.Esport.rs"
+},
+{
+"name": "MNE: Arena Fight",
+"src": "RS1",
+"id": "Arena.Fight.rs"
+},
+{
+"name": "MNE: Eurosport 1",
+"src": "RS1",
+"id": "Eurosport.1.HD.rs"
+},
+{
+"name": "MNE: Eurosport 2",
+"src": "RS1",
+"id": "Eurosport.2.HD.rs"
+}
+]
